@@ -7,6 +7,8 @@ they must be somewhere on your system where they can be found by any program sys
 I have only tested this implementation on 32bit and 64bit windows. I don't know if the pipes unit is crossplatform, i think it will only work on Windows but I am not sure.
 There is a demo of a client, a server and a (windows)service implementation in the \demo directory. For the demo to work correctly you need the json library superobject: [superobject](https://github.com/hgourvest/superobject) or use my fork: [superobject](https://github.com/OwlHatSoftware/superobject).
 
+demo: [demo](https://github.com/OwlHatSoftware/pipeclientserver/blob/main/doc/PipeClientServer.mp4)
+
 
 
 
